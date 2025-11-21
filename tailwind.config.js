@@ -6,9 +6,7 @@ export default {
     ],
     theme: {
         extend: {
-            fontFamily: {
-                sans: ['Inter', 'sans-serif'],
-            },
+
             fontFamily: {
                 sans: ['"Plus Jakarta Sans"', 'sans-serif'],
                 heading: ['"Outfit"', 'sans-serif'],
