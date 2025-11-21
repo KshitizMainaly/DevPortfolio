@@ -10,6 +10,14 @@ A modern, responsive personal portfolio website built with React, TypeScript, Vi
 - ✨ **Animations**: Smooth animations powered by Framer Motion.
 - 🧩 **Components**: Modular and reusable component architecture.
 
+![Project Preview](./public/PortfoliofirstOne.png)
+
+![Project Preview](./public/PortfolioSecondOne.png)
+
+![Project Preview](./public/PortfolioThirdOne.png)
+
+![Project Preview](./public/PortfolioFourthOne.png)
+
 ## Tech Stack
 
 - **Frontend**: React + TypeScript
