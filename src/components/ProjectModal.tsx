@@ -57,6 +57,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, isOpen, onC
                                 <img
                                     src={project.image}
                                     alt={project.title}
+                                    loading="lazy"
                                     className="w-full h-full object-cover"
                                 />
                             </div>
